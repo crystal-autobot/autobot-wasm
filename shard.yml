@@ -1,0 +1,23 @@
+name: autobot-wasm
+version: 0.1.0
+
+authors:
+  - Vitalii Elenhaupt <velenhaupt@gmail.com>
+
+description: WebAssembly plugin for Autobot - run WASM tools via WASI
+
+crystal: ">= 1.14.0"
+
+license: MIT
+
+dependencies:
+  autobot:
+    github: crystal-autobot/autobot
+    version: ~> 0.3.0
+  wasmer:
+    github: naqvis/wasmer-crystal
+
+development_dependencies:
+  ameba:
+    github: crystal-ameba/ameba
+    version: ~> 1.6.0

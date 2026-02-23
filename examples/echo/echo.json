@@ -1,0 +1,12 @@
+{
+  "name": "echo",
+  "description": "Echo the input parameters back as a JSON string",
+  "parameters": {
+    "properties": {
+      "message": { "type": "string", "description": "The message to echo back" }
+    },
+    "required": ["message"]
+  },
+  "timeout": 10,
+  "env": {}
+}

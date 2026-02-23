@@ -1,0 +1,24 @@
+# Crystal
+/bin/
+/lib/
+/.shards/
+/.crystal/
+shard.lock
+
+# Build artifacts
+*.dwarf
+*.o
+*.a
+
+# Rust (examples)
+**/target/
+
+# IDE
+/.vscode/
+/.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
